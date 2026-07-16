@@ -1,0 +1,11 @@
+### Create Student
+POST http://localhost:8081/student
+Content-Type: application/json
+
+{
+  "name": "Yojit",
+  "age": 20,
+  "city": "Rajkot"
+}
+
+###
